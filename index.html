@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CREANDO — Maceteros artesanales hechos con cáscara de tamarindo. Ecológicos, resistentes y biodegradables. Transformando residuos en vida y diseño." />
+  <title>CREANDO · Maceteros de cáscara de tamarindo</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Dancing+Script:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome (íconos) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       1. BARRA SUPERIOR (SLOGAN)
+  ============================================================= -->
+  <div class="topbar">
+    <p>Transformando residuos en vida y diseño.</p>
+  </div>
+
+  <!-- ============================================================
+       2. HEADER / NAVEGACIÓN (STICKY)
+  ============================================================= -->
+  <header class="header" id="inicio">
+    <div class="header__inner">
+      <!-- Logo oficial (no recrear) -->
+      <a href="#inicio" class="header__logo" aria-label="CREANDO - Inicio">
+        <picture>
+          <source srcset="assets/img/logo.webp" type="image/webp" />
+          <img src="assets/img/Logo.png" alt="Logo de CREANDO: emblema verde con hojas y la palabra Creando" width="56" height="56" loading="eager" />
+        </picture>
+      </a>
+
+      <!-- Navegación principal -->
+      <nav class="nav" aria-label="Navegación principal">
+        <ul class="nav__list" id="navList">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#maceteros">Maceteros</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <!-- Acciones (íconos) -->
+      <div class="header__actions">
+        <button class="icon-btn" id="searchToggle" aria-label="Buscar maceteros" aria-expanded="false" aria-controls="searchBar"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></button>
+        <button class="icon-btn" id="accountToggle" aria-label="Mi cuenta" aria-haspopup="dialog"><i class="fa-solid fa-user" aria-hidden="true"></i></button>
+        <button class="icon-btn icon-btn--cart" id="cartToggle" aria-label="Abrir carrito de compras" aria-expanded="false" aria-controls="cartDrawer">
+          <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+          <span class="cart-count" id="cartCount" aria-live="polite">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="navList">
+          <i class="fa-solid fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Barra de búsqueda desplegable -->
+    <div class="search-bar" id="searchBar" hidden>
+      <div class="search-bar__inner">
+        <i class="fa-solid fa-magnifying-glass search-bar__icon" aria-hidden="true"></i>
+        <input type="search" id="searchInput" class="search-bar__input"
+               placeholder="Buscar maceteros..." aria-label="Buscar maceteros" />
+        <button class="search-bar__close" id="searchClose" aria-label="Cerrar búsqueda">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================================================
+         3. HERO
+    ============================================================= -->
+    <section class="hero">
+      <div class="hero__inner">
+        <div class="hero__text">
+          <h1 class="hero__title">
+            Maceteros de cáscara de
+            <span class="script">Tamarindo</span>
+          </h1>
+
+          <ul class="badges" aria-label="Características del producto">
+            <li class="badge"><i class="fa-solid fa-leaf" aria-hidden="true"></i> Ecológico</li>
+            <li class="badge"><i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i> Artesanal</li>
+            <li class="badge"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Resistente</li>
+            <li class="badge"><i class="fa-solid fa-recycle" aria-hidden="true"></i> Biodegradable</li>
+          </ul>
+
+          <a href="#maceteros" class="btn btn--primary hero__cta">Ver maceteros</a>
+        </div>
+
+        <div class="hero__media">
+          <picture>
+            <source srcset="assets/img/hero-macetero.webp" type="image/webp" />
+            <img src="assets/img/hero-macetero.jpg"
+                 alt="Macetero artesanal de cáscara de tamarindo con una planta verde"
+                 width="560" height="520" loading="eager" />
+          </picture>
+        </div>
+      </div>
+      <br>
+    </section>
+    <!-- ============================================================
+         4. SOBRE NOSOTROS
+    ============================================================= -->
+    <section id="nosotros">
+      <h2 class="section-bar">Sobre nosotros</h2>
+      <div class="container split">
+        <div class="split__media">
+          <picture>
+            <source srcset="assets/img/macetero-redondo.webp" type="image/webp" />
+            <img src="assets/img/macetero-redondo.jpg"
+                 alt="Suculenta plantada en un macetero redondo de cáscara de tamarindo"
+                 width="520" height="380" loading="lazy" />
+          </picture>
+        </div>
+        <div class="split__text">
+          <p>
+            Somos un emprendimiento comprometido con el medio ambiente. Transformamos la
+            cáscara de tamarindo en maceteros con diseños únicos, promoviendo así el
+            consumo responsable.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. BENEFICIOS
+    ============================================================= -->
+    <section id="beneficios">
+      <h2 class="section-bar">Beneficios</h2>
+      <div class="container split split--reverse">
+        <div class="split__text">
+          <ul class="benefits">
+            <li><i class="fa-solid fa-seedling" aria-hidden="true"></i> Hechos con materiales naturales y renovables.</li>
+            <li><i class="fa-solid fa-earth-americas" aria-hidden="true"></i> Reducen el impacto ambiental.</li>
+            <li><i class="fa-solid fa-gem" aria-hidden="true"></i> Diseño único y duradero.</li>
+            <li><i class="fa-solid fa-house-chimney" aria-hidden="true"></i> Ideales para interiores y exteriores.</li>
+          </ul>
+        </div>
+        <div class="split__media">
+          <picture>
+            <source srcset="assets/img/macetero-clasico.webp" type="image/webp" />
+            <img src="assets/img/macetero-clasico.jpg"
+                 alt="Macetero clásico de cáscara de tamarindo con una planta"
+                 width="520" height="380" loading="lazy" />
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         6. NUESTRO PROCESO
+    ============================================================= -->
+    <section id="proceso">
+      <h2 class="section-bar">Nuestro proceso</h2>
+      <div class="container">
+        <ol class="process">
+          <li class="process__step">
+            <i class="fa-solid fa-hand-holding-seedling process__icon" aria-hidden="true"></i>
+            <h3>Recolección</h3>
+            <p>Recolectamos la cáscara de tamarindo de diversos productores.</p>
+          </li>
+          <li class="process__arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></li>
+          <li class="process__step">
+            <i class="fa-solid fa-mortar-pestle process__icon" aria-hidden="true"></i>
+            <h3>Preparación</h3>
+            <p>Limpiamos, secamos y trituramos la cáscara para obtener la pasta.</p>
+          </li>
+          <li class="process__arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></li>
+          <li class="process__step">
+            <i class="fa-solid fa-sun process__icon" aria-hidden="true"></i>
+            <h3>Moldeado y secado</h3>
+            <p>Moldeamos cada pieza a mano y la dejamos secar al sol.</p>
+          </li>
+          <li class="process__arrow" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></li>
+          <li class="process__step">
+            <i class="fa-solid fa-wand-magic-sparkles process__icon" aria-hidden="true"></i>
+            <h3>Producto final</h3>
+            <p>Lijamos imperfecciones para un mejor acabado.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7. NUESTROS MACETEROS (CATÁLOGO)
+    ============================================================= -->
+    <section id="maceteros">
+      <h2 class="section-bar">Nuestros maceteros</h2>
+      <div class="container">
+        <div class="catalog">
+
+          <article class="card">
+            <div class="card__media">
+              <picture>
+                <source srcset="assets/img/macetero-clasico.webp" type="image/webp" />
+                <img src="assets/img/macetero-clasico.jpg"
+                     alt="Macetero Clásico de cáscara de tamarindo" loading="lazy" />
+              </picture>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Macetero Clásico</h3>
+              <p class="card__size">15 cm diámetro × 13 cm alto</p>
+              <p class="card__price">S/ 35.00</p>
+              <button class="btn btn--primary add-to-cart" data-nombre="Macetero Clásico" data-precio="35">
+                <i class="fa-solid fa-cart-plus" aria-hidden="true"></i> Añadir al carrito
+              </button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <picture>
+                <source srcset="assets/img/macetero-redondo.webp" type="image/webp" />
+                <img src="assets/img/macetero-redondo.jpg"
+                     alt="Macetero Redondo de cáscara de tamarindo" loading="lazy" />
+              </picture>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Macetero Redondo</h3>
+              <p class="card__size">12 cm diámetro × 10 cm alto</p>
+              <p class="card__price">S/ 28.00</p>
+              <button class="btn btn--primary add-to-cart" data-nombre="Macetero Redondo" data-precio="28">
+                <i class="fa-solid fa-cart-plus" aria-hidden="true"></i> Añadir al carrito
+              </button>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__media">
+              <picture>
+                <source srcset="assets/img/macetero-colgante.webp" type="image/webp" />
+                <img src="assets/img/macetero-colgante.jpg"
+                     alt="Macetero Colgante de cáscara de tamarindo" loading="lazy" />
+              </picture>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">Macetero Colgante</h3>
+              <p class="card__size">15 cm diámetro × 10 cm alto</p>
+              <p class="card__price">S/ 42.00</p>
+              <button class="btn btn--primary add-to-cart" data-nombre="Macetero Colgante" data-precio="42">
+                <i class="fa-solid fa-cart-plus" aria-hidden="true"></i> Añadir al carrito
+              </button>
+            </div>
+          </article>
+
+        </div>
+        <p class="catalog__empty" id="catalogEmpty" hidden>No se encontraron maceteros.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         8. TESTIMONIOS
+    ============================================================= -->
+    <section id="testimonios">
+      <h2 class="section-bar">Testimonios</h2>
+      <div class="container">
+        <div class="testimonials">
+
+          <figure class="testimonial">
+            <picture>
+              <source srcset="assets/img/testimonio-1.webp" type="image/webp" />
+              <img class="testimonial__avatar" src="assets/img/testimonio-1.jpg"
+                   alt="Retrato de María García" width="80" height="80" loading="lazy" />
+            </picture>
+            <div class="stars" aria-label="5 de 5 estrellas">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <blockquote>"Me encantó la calidad y el diseño. Cada pieza se siente única y cuida el planeta."</blockquote>
+            <figcaption>María García · Piura</figcaption>
+          </figure>
+
+          <figure class="testimonial">
+            <picture>
+              <source srcset="assets/img/testimonio-2.webp" type="image/webp" />
+              <img class="testimonial__avatar" src="assets/img/testimonio-2.jpg"
+                   alt="Retrato de Carlos Pérez" width="80" height="80" loading="lazy" />
+            </picture>
+            <div class="stars" aria-label="5 de 5 estrellas">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <blockquote>"Son hermosos y resistentes. Llevan meses en mi jardín y siguen impecables."</blockquote>
+            <figcaption>Carlos Pérez · Tumbes</figcaption>
+          </figure>
+
+          <figure class="testimonial">
+            <picture>
+              <source srcset="assets/img/testimonio-3.webp" type="image/webp" />
+              <img class="testimonial__avatar" src="assets/img/testimonio-3.jpg"
+                   alt="Retrato de Mariana Aguirre" width="80" height="80" loading="lazy" />
+            </picture>
+            <div class="stars" aria-label="5 de 5 estrellas">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <blockquote>"El tamaño pequeño es ideal para mi escritorio. Le da un toque natural a la oficina."</blockquote>
+            <figcaption>Mariana Aguirre · Lima</figcaption>
+          </figure>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       9. FOOTER
+  ============================================================= -->
+  <footer class="footer" id="contacto">
+    <div class="container footer__grid">
+
+      <!-- Suscripción -->
+      <div class="footer__col">
+        <h3 class="footer__title">Suscríbete a nuestra página</h3>
+        <form class="subscribe" id="subscribeForm" novalidate>
+          <label class="sr-only" for="emailInput">Correo electrónico</label>
+          <input type="email" id="emailInput" name="email" placeholder="Correo electrónico" required />
+          <button type="submit" class="btn btn--primary">Enviar</button>
+          <p class="subscribe__msg" id="subscribeMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <!-- Redes -->
+      <div class="footer__col">
+        <h3 class="footer__title">Puedes seguirnos en</h3>
+        <div class="socials">
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <!-- Información -->
+      <div class="footer__col">
+        <h3 class="footer__title">Información</h3>
+        <ul class="footer__links">
+          <li><a href="#" class="footer-doc" data-doc="privacidad">Política de Privacidad</a></li>
+          <li><a href="#" class="footer-doc" data-doc="ventas">Condiciones de Ventas</a></li>
+          <li><a href="#" class="footer-doc" data-doc="cambios">Cambios y devoluciones</a></li>
+          <li><a href="#" class="footer-doc" data-doc="cookies">Política de Cookies</a></li>
+          <li><a href="#" class="footer-doc" data-doc="reclamaciones">Libro de Reclamaciones</a></li>
+        </ul>
+        <ul class="footer__contact">
+          <li><i class="fa-solid fa-globe" aria-hidden="true"></i> www.creando.pe</li>
+          <li><i class="fa-solid fa-envelope" aria-hidden="true"></i> Creando@gmail.com</li>
+          <li><i class="fa-solid fa-phone" aria-hidden="true"></i> +51 986 564 823</li>
+        </ul>
+      </div>
+
+    </div>
+    <p class="footer__copy">© 2026 CREANDO · Hecho con cáscara de tamarindo en Perú.</p>
+  </footer>
+
+  <!-- ============================================================
+       CARRITO (DRAWER LATERAL)
+  ============================================================= -->
+  <div class="cart-overlay" id="cartOverlay" hidden></div>
+
+  <aside class="cart" id="cartDrawer" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="cart__header">
+      <h2 class="cart__title">Tu carrito</h2>
+      <button class="cart__close" id="cartClose" aria-label="Cerrar carrito">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <!-- Lista de productos (se rellena por JS) -->
+    <ul class="cart__items" id="cartItems"></ul>
+
+    <!-- Mensaje de carrito vacío -->
+    <p class="cart__empty" id="cartEmpty">Tu carrito está vacío.</p>
+
+    <!-- Pie: total y acciones -->
+    <div class="cart__footer">
+      <div class="cart__total-row">
+        <span>Total</span>
+        <span class="cart__total" id="cartTotal">S/ 0.00</span>
+      </div>
+      <button class="btn btn--primary cart__checkout" type="button">Finalizar compra</button>
+      <button class="cart__clear" id="cartClear" type="button">Vaciar carrito</button>
+    </div>
+  </aside>
+
+  <!-- ============================================================
+       MODAL DE CUENTA (DEMO — sin autenticación real)
+  ============================================================= -->
+  <div class="modal" id="accountModal" hidden>
+    <div class="modal__overlay" id="accountOverlay"></div>
+
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="accountTitle">
+      <button class="modal__close" id="accountClose" aria-label="Cerrar ventana">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+
+      <h2 class="modal__title" id="accountTitle">Mi cuenta</h2>
+
+      <!-- Pestañas -->
+      <div class="tabs" role="tablist" aria-label="Iniciar sesión o registrarse">
+        <button class="tab is-active" id="tabLogin" data-tab="login" role="tab" aria-selected="true">Iniciar sesión</button>
+        <button class="tab" id="tabRegister" data-tab="register" role="tab" aria-selected="false">Registrarse</button>
+      </div>
+
+      <!-- Formulario: Iniciar sesión -->
+      <form class="account-form" id="loginForm" data-panel="login" novalidate>
+        <label class="account-form__label" for="loginEmail">Correo electrónico</label>
+        <input type="email" id="loginEmail" class="account-form__input" placeholder="tucorreo@ejemplo.com" required />
+
+        <label class="account-form__label" for="loginPass">Contraseña</label>
+        <input type="password" id="loginPass" class="account-form__input" placeholder="Mínimo 6 caracteres" required />
+
+        <button type="submit" class="btn btn--primary account-form__submit">Entrar</button>
+        <p class="account-form__msg" id="loginMsg" role="status" aria-live="polite"></p>
+      </form>
+
+      <!-- Formulario: Registrarse -->
+      <form class="account-form" id="registerForm" data-panel="register" hidden novalidate>
+        <label class="account-form__label" for="regName">Nombre</label>
+        <input type="text" id="regName" class="account-form__input" placeholder="Tu nombre" required />
+
+        <label class="account-form__label" for="regEmail">Correo electrónico</label>
+        <input type="email" id="regEmail" class="account-form__input" placeholder="tucorreo@ejemplo.com" required />
+
+        <label class="account-form__label" for="regPass">Contraseña</label>
+        <input type="password" id="regPass" class="account-form__input" placeholder="Mínimo 6 caracteres" required />
+
+        <label class="account-form__label" for="regPass2">Confirmar contraseña</label>
+        <input type="password" id="regPass2" class="account-form__input" placeholder="Repite la contraseña" required />
+
+        <button type="submit" class="btn btn--primary account-form__submit">Crear cuenta</button>
+        <p class="account-form__msg" id="registerMsg" role="status" aria-live="polite"></p>
+      </form>
+
+      <p class="modal__note">Demo visual: no se realiza autenticación real ni se guardan tus datos.</p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MODAL DE DOCUMENTOS LEGALES (contenido inyectado por JS)
+  ============================================================= -->
+  <div class="modal" id="legalModal" hidden>
+    <div class="modal__overlay" id="legalOverlay"></div>
+
+    <div class="modal__dialog modal__dialog--doc" role="dialog" aria-modal="true" aria-labelledby="legalTitle">
+      <button class="modal__close" id="legalClose" aria-label="Cerrar ventana">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <h2 class="modal__title modal__title--left" id="legalTitle"></h2>
+      <div class="legal-content" id="legalBody"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
